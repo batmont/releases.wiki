@@ -1,4 +1,4 @@
-Create new page 
+Create new page.
 Page name Home exists already.
 
 attach
